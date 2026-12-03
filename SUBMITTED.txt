@@ -1,0 +1,7 @@
+Submission: 01a239a5-dc60-76d9-a2cf-7ccbf7e54c57
+Competition: u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1
+Title: Alien tourist's one-star review of Earth
+Commit: fe0c845ec9c60d25b2c1c9640d42d398d3d8d01f
+Receipt: 2026-12-03T02:05:00.873Z (09:05 WIB, before round 1 cutoff 12:47 WIB)
+Entry text: While visiting Earth, airport security made me remove my shoes, then sent me barefoot across the same public floor. One star; the floor passed without screening.
+Model: gpt-6.1-sol (Codex 0.80.0 via Xingchi; gpt-6-astra 404, unsupported by account group)
